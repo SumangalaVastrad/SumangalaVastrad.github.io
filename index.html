@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumangala Vastrad – AI &amp; Data Science</title>
+<meta name="description" content="Portfolio of Sumangala Vastrad, AI and Data Science engineering student at NMIT Bengaluru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f5; --surface:#ffffff; --ink:#15202b; --muted:#566574; --line:#d5dce4;
+  --accent:#0c5d7d; --box:#e4572e;
+  --display:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f161d; --surface:#17212b; --ink:#e8eef4; --muted:#9aabba; --line:#2a3744; --accent:#6cc4e3; --box:#ff8a63;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--box);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;justify-content:flex-end;padding:22px 0;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero h1{font:800 clamp(2.8rem,9vw,6rem)/1 var(--display);letter-spacing:-.03em;margin:0 0 34px}
+.hero h1 span{display:block}
+.det{position:relative;display:inline-block;padding:4px 10px;margin:6px 0}
+.det::before{content:"";position:absolute;inset:0;border:2px solid var(--box);border-radius:3px;
+  clip-path:inset(0 100% 100% 0);animation:draw 1.1s .3s ease-out forwards}
+.det i{position:absolute;left:-2px;top:-1.35rem;font:500 .72rem/1 var(--body);font-style:normal;background:var(--box);color:#fff;padding:3px 7px;border-radius:3px;opacity:0;animation:fade .3s 1.3s forwards}
+.d2::before{animation-delay:.7s}.d2 i{animation-delay:1.7s}
+@keyframes draw{to{clip-path:inset(0 0 0 0)}}
+@keyframes fade{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.det::before{animation:none;clip-path:none}.det i{animation:none;opacity:1}html{scroll-behavior:auto}}
+.lede{max-width:56ch;font-size:1.2rem;color:var(--ink);margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:800 1.9rem/1.2 var(--display);letter-spacing:-.02em;margin:0 0 28px}
+.projects{display:grid;gap:18px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px 26px}
+.proj h3{font:600 1.25rem/1.3 var(--display);margin:0 0 6px}
+.proj p{margin:0 0 14px;color:var(--muted);max-width:68ch}
+.stack{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 14px}
+.stack li{font-size:.85rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 12px}
+.links{display:flex;gap:18px;font-size:.95rem}
+.grp{font:600 1.05rem var(--display);color:var(--accent);margin:34px 0 14px}
+.grp:first-child{margin-top:0}
+.proj ul.pts{margin:0 0 14px;padding-left:1.1rem;color:var(--muted);max-width:68ch}
+.proj ul.pts li{margin:0 0 4px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.skills h3{font:600 1.05rem var(--display);margin:0 0 8px}
+.skills ul,.plain{list-style:none;padding:0;margin:0}
+.skills li{color:var(--muted)}
+.edu{display:grid;gap:22px}
+.edu strong{font-weight:500}
+.edu span{display:block;color:var(--muted);font-size:.95rem}
+footer{padding:44px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:560px){nav{justify-content:flex-start;flex-wrap:wrap}.hero{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <h1>
+      <span>Sumangala</span>
+      <span>Vastrad</span>
+    </h1>
+    <p class="lede">I'm an AI and Data Science engineering student in Bengaluru. I build ML and RAG projects, deploy apps on AWS, and turn raw data into dashboards.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" id="resume" href="#">Download resume</a>
+      <a class="btn" href="https://github.com/SumangalaVastrad">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/sumangala-vastrad">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+<h3 class="grp">AI and machine learning</h3>
+<article class="proj"><h3>Universal Multi-Document Hybrid RAG Engine</h3><ul class="pts"><li>Hybrid RAG system on LangChain and FAISS with a page-aware ingestion pipeline for multi-page research papers and resumes.</li><li>Combines dense search (all-MiniLM-L6-v2) with source-aware keyword search, merged using Reciprocal Rank Fusion (k = 60).</li><li>Runs Qwen 3.6 27B on Groq LPU, with a Gradio interface that shows page-level citations. Built with Rohith.</li></ul><ul class="stack"><li>Python</li><li>FAISS</li><li>Groq LPU</li><li>LangChain</li><li>Gradio</li></ul><div class="links"><a href="https://github.com/SumangalaVastrad/universal-rag-assistant">Code</a><a href="https://huggingface.co/spaces/Sumavasterd111/universal-rag-assistant">Live demo</a></div></article>
+<article class="proj"><h3>Crowd Density Estimation Using Surveillance Camera</h3><ul class="pts"><li>Detects and counts people in surveillance video using YOLO and CNN-based feature extraction.</li><li>Generates real-time crowd density predictions from video frames, with improved accuracy through iterative training and parameter tuning.</li></ul><ul class="stack"><li>Python</li><li>OpenCV</li><li>YOLO</li><li>CNN</li></ul><div class="links"><a href="https://github.com/SumangalaVastrad/crowd-density-estimation">Code</a></div></article>
+<article class="proj"><h3>Neural Network Efficiency</h3><ul class="pts"><li>Student project exploring ways to improve the training speed and inference performance of neural networks.</li><li>Covers model pruning, quantization and knowledge distillation, with pruning experiments on the Iris, Car Evaluation, MNIST and Sonar datasets.</li></ul><ul class="stack"><li>Python</li><li>PyTorch</li><li>NumPy</li></ul><div class="links"><a href="https://github.com/SumangalaVastrad/neural-network-efficiency-increasing">Code</a></div></article>
+<h3 class="grp">Cloud and automation</h3>
+<article class="proj"><h3>Flask S3 File Uploader</h3><ul class="pts"><li>Flask web app where you choose a file, upload it to AWS S3 with Boto3, and see the list of files already stored.</li><li>Shows clear messages for a missing file, a wrong bucket name or missing AWS credentials.</li><li>Deployed on an EC2 Ubuntu instance with security groups and an IAM role for least-privilege S3 access.</li></ul><ul class="stack"><li>Python</li><li>Flask</li><li>AWS EC2</li><li>S3</li><li>IAM</li><li>Boto3</li></ul><div class="links"><a href="https://github.com/SumangalaVastrad/flask-s3-uploader">Code</a></div></article>
+<article class="proj"><h3>S3 File Organizer</h3><ul class="pts"><li>Python script that uploads files from a local folder to an Amazon S3 bucket and sorts them into folders by file type.</li><li>Authenticated through the AWS CLI; files it does not recognise go into an other/ folder.</li></ul><ul class="stack"><li>Python</li><li>AWS S3</li><li>Boto3</li><li>IAM</li></ul><div class="links"><a href="https://github.com/SumangalaVastrad/s3-file-organizer">Code</a></div></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Programming</h3><ul><li>Python, SQL, HTML</li></ul></div>
+      <div><h3>AI and ML</h3><ul><li>Machine learning, deep learning</li><li>Computer vision, YOLO, CNN</li><li>LangChain, FAISS, RAG</li></ul></div>
+      <div><h3>Cloud</h3><ul><li>AWS (EC2, S3, IAM)</li><li>Google Cloud Platform</li><li>Linux command line</li></ul></div>
+      <div><h3>Data</h3><ul><li>Power BI, DAX, Excel</li><li>Pandas, NumPy, Matplotlib</li><li>MySQL, SQLite, DBMS</li></ul></div>
+      <div><h3>Tools</h3><ul><li>Git, GitHub</li><li>Google Colab</li></ul></div>
+    </div>
+    <h3 style="font:600 1.05rem var(--display);margin:34px 0 8px">Certifications</h3>
+    <ul class="plain"><li>AWS Academy Graduate, Amazon Web Services (2026)</li><li>Google Cloud Certification, Cloud Engineer track (2026)</li><li>Introduction to Networking and Cloud Computing, Microsoft via Coursera (Oct 2025)</li><li>Software Engineering Fundamentals: Software Development and Testing, Infosys Springboard (Apr 2025)</li><li>Cloud Computing Certification, S.V. Mind Logic (2023)</li></ul>
+  </section>
+
+  <section id="education">
+    <h2>Education and experience</h2>
+    <div class="edu">
+      <div><strong>B.E. in Artificial Intelligence and Data Science</strong>
+        <span>Nitte Meenakshi Institute of Technology (NMIT), Bengaluru · Aug 2024 to Jul 2027</span></div>
+      <div><strong>Diploma in Computer Science and Engineering</strong>
+        <span>Government Polytechnic RBK-NT, Bagalkot · Aug 2021 to May 2024 · CGPA 8.70 / 10</span></div>
+      <div><strong>Cloud Computing Intern, S.V. Mind Logic</strong>
+        <span>July 2023 · Learned IaaS, PaaS, SaaS and deployment models, and helped with basic virtual server management and deployment workflows.</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm open to internships and entry-level roles in cloud, data and AI. The best way to reach me is email or LinkedIn.</p>
+    <p><a href="mailto:sbvastrad2005@gmail.com">sbvastrad2005@gmail.com</a></p>
+  </section>
+
+  <footer>© <span id="yr">2026</span> Sumangala Vastrad · Bengaluru, India</footer>
+</div>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
+<script>
+(function(){
+  var btn=document.getElementById("resume");
+  try{
+    var bin=atob("JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIgL0Y0IDcgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0Jhc2VGb250IC9UaW1lcy1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9UaW1lcy1Sb21hbiAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjMgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2dpdGh1Yi5jb20vU3VtYW5nYWxhVmFzdHJhZCkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAyNjEuNTQ0NCA3NTkuNzgzMyAyOTAuOTQ0NCA3NzEuNTQzMyBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNiAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL3N1bWFuZ2FsYS12YXN0cmFkKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDI5Ny44MDQ0IDc1OS43ODMzIDMzMy43MzEyIDc3MS41NDMzIF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago3IDAgb2JqCjw8Ci9CYXNlRm9udCAvVGltZXMtSXRhbGljIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GNCAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0Fubm90cyBbIDUgMCBSIDYgMCBSIF0gL0NvbnRlbnRzIDEyIDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDExIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAKICAvVHJhbnMgPDwKCj4+IC9UeXBlIC9QYWdlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTEgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoxMCAwIG9iago8PAovQXV0aG9yIChTdW1hbmdhbGEgVmFzdHJhZCkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTEyOTA3MzUxNSswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTEyOTA3MzUxNSswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoU3VtYW5nYWxhIFZhc3RyYWQgLSBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA4IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTIgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMzQwNQo+PgpzdHJlYW0KR2F1YFY/JCJeaig0Rk40XDwib2ZCXzJUVDtkNlpeRT8qO1RpdHNPLT5OTTNbQkxAaCxbNzI2XThGO0pxZGsoXDgiJUcoTGx1RWhQVWZRZzxnWlAvVEREcj8hcHA5VSomLnRJLmwlXWNiPVowIkNhYDdpV1ZCXC1vXkE2ZktbMlM8K0wxXnNBIjcjY0RpT091JGtBXTIqXCd0LWxiW0BQI2BUJU9XWylrNVZLWFJKdGxGRFowcXMrMCY3T09CREBlI3RCTi4sMjxUIUkkUlJmNigySW8qVTcmNj0xdWhfJVJ1ZWoyckZfXyxlR0JPTFZoNCdOWTZpSnVhYz0ycGJOQVAvKCMqVnUyIzEhQTVQVV04YiwjOFsrdWJCSjtjNi9UXzptLV8sOGVpJDdraHQpWVxjajQwaDB0Zj0vMVQjTU9SZCVGOFtPb05SRDc8bHQ8I1QnNl9RW2siX2FKYFJodDhOVVNBK0MkIjhHWT4oRiZsXWdoRTdYVFs0IihmMm5QakUkWEVKNS5jZCptUEtvSmBaPCsnXFsyO05nUmBeKzorVCc6WUZxZms8N20iL1x1YjdDbV9xPyxobjZIcDpEaV1QPzQxWCdoU2FfdEx0bVEiZk05YzRRXU5Ra2szaWNVW0pCUF5YTEFGRS1gPXRwNiE3TzxHYXN0UkJwZSZCPzNHazZGO2E3KCUpbmFXIUBKWi9rV0xVaVA8ZT0+W2pTVXVwWltfIl87Yi8/NGMrUFAkXU42PjErKXVYaUZ0Ol5GJ15Oa0tvQSlNcSltcT1gLkVdIUdubWZQTzk8XU5TcCtsQ2xORlBjVEBrKEc/cVUrN0NcYm5JM2tbQjZaay1ZQGoscScnMVZCQXNSSDZRUjNZWzdRUWs6aWgpNm1IKW05LE8uLGdaLChOLmpCaCk5V2U+UCw1TS9URidjbEdpLjNUKDtuLl5WZkItViQtQURDTTAuRFtxJy1EIVEoYEBlXlM/RiwmLTMxVz87YEQ0LHRZVnJEamROb009TGhyMytXVUUkbz9vdC9wZEkjMCJyOWRrSGNBWnJqUjBcQjM3WlNVZzs3JjFNY1U2K2ZRQDdndSxCUGheLV9uayIwbi1fY0omLjNLNiVbZmBOISVecy1uXihVdGdcQyEpJnMvNDJGKSFhSmdlYk5cRUtdYEUuOVllIj88Pk0/P0k5PixtMllZOzVNKmtWMm5jISZBc0NJOjtTTkA8QkdMXzhJYiRAZFU5TllQRktrUlNaMk1XaDozVUtYRWpoa0dTSTpCY25XRVI2JjJOVCdiZVxrVz9PUDZTWG9tUGxrVmlzWVlnKU4jNEI/ZCFEVi8qKVM8REdHXUw/OzZJcEBQRUFuJVE5dGtfIUhddEdAQHA/Wml0JllsUW46Xz82Z1tESjpkMFZOIlZxOVxoNyJqWU5QRXFGVSlKLFNqUjFdPyFJb3QmSEg9aCYkWCMsTnM0TFZASitzJyg1L2UmX0lLR1RsdSFCaSh1NTgwQXQ8VzglbEltJ1tnczhlJiNJJylATS8sUWluYSdSY2BaQi8yIVItbjJXRj0lWCwlQkskNmtnPydCaC4iKEEuZ2FgOyU8RVlsTExmRVw7cWdpUHIyIkxrQG9vaU1JZVxWXkNIaSF0SV07NlJVbV1QNFNDZUwxWE9IWis3Oj0tLVA6Kl1BMFhXckZuOGlxTXJsTU89PU8uWzZPZSQmODMqLEdrcmZpPzpxVUM3Zms+JHJDKGJIX1tIX0dQLUlUNlk0XnJcVDBINE9naz9zOTptLV0rUUxiUzxRP1Q8cWg3ZF9MXE5KMmZQbytvMEA9ZiczRk8iQGNYVTldOm1vLmM5J2daMCVFOSokakAvRUhWam90JVAkNFJnXCU0SV1lKkwqWkM0aiE/VDUqU2lbWyYzJFlsYWNsSjQ+QUVcJz9sdFtcX0crKmNmY0lVJGhBLD8yWkkuLnJUZEcuO1xoZ0NxZmRQNHBoJ0VvRUI1L0tuQ0hxRnA+PDdeYyxDMkElRCM5LmRBZkBgQEZ0NDclX18kZldJOCc9Xy1dU1dQUiU2YTIjO21LPSckQ1xaJDpgKz9pakNvJG5pdSEwRCY1ISpIUVhFP15ORlMtLSdjamE8KlZtZmFhbnU5amlgL0xaQC11KlAuPlFOXmcqdHJdNFRjXWhCWTErbF9MXkVcZ1U3aVojMTpNb1JvJGBILjpvb3AvQmQ9cHJdZz8+bl5WW2RbPCpqQFVsXVEkZXE1PEooW1diQztfbTRDKURGTFZHOlljYkJcSjY/LGRgYidfQSJkKi9ONWY5aGtUNUhmdC4pTT8nXSM7LCMxXEFTPj5ORGszMVlpRkkhcFNbJUMkXHFULXMpby9QViRxUllHVGUxV2I3MSlnOSQzN1NnTWtXSzpOWSdnPSk9VG1IUSgoMGo+KmhoZ2JYXT5GXjBBW18xPDJJazxbci8sOVMnIUxiZCUvXiJXQlNtbTRcKyFiRV9dWl1DInUoWiJnQC4hMyNxVzY7OiFHcSMkTkljMUI/aXFmUCRkSzRWYzBIN0g9SCJMdEBIbitcbU9qbGZMcy5JZDRRTmkiSFVoaEM9N1JUMUkzMzgmWUUxND1BJ2lcPzg/Kltpb2FlKWBQU3IndWo3cjUjMkMpXkFWQTRoVFpoOiwtKE1Mc10kQSFCNHJGUC49I2VKP10qQjApKGRPbWwyNCJdLUk1SDRBQ2E4cFEwLiYxbENrTz4oQUg7TC40Qig6ZkVkRTU3OjUnLllkNVNQWlNbbk1vUyRNIVRlSVYsJjQpKDU/K05FXFNKVjglbj5jPyM8L0ZaOktUdDhnNDU3N0VhdHExO1l0NCY0bkElb2MiWjJkImFxJjkyJ1ZQbzNvUC8mK2hNcz5ITGwlaiNbJ0hGQiJNM2xmbiFTTzMnLCZBRzhrKz88JGBwUWhhQnBUc0BcNFBlM09dJS4xPFtQWFxUXmxQWUxgUEImMEEzLm5XSjNzai05cV8oTkstIjUwKHIvUU0nIWhsazdiZGFcJiJnZ19fbkFNIiwwRWVrRzZ0TVo9RSkjWkU8IzJlK1RpOVhNZWk9YTNRKzshO1diMGBDMighJVJBc1cwQGtXPCgkOTcqU0ZgXGRlUSRQYEk+OT5GMFUoUSw7cW5RQiNKb21mX1MyJ08jQk9ZUzssLGhkZHBac1VmKiZsa3MuO25UMVRwI1c/NG8pYkxvM0snci5iJzZhWSwlJT5QSmcpWWMoPztbUmppTildOzk3LGZHI15WXjprNUpWIjtbWFhETmZJVjVCbXFDXkxWYCM7VnNkPl4vcTNhQWEnUWA0QXVKMUJgWV82VjJXbXRGK2NobmZTLFIjM1xSSypaYFVuNVN1M0w9biU5cHJTPkdkSls1KWEhUU07SEA/PjgoRylUN2dAKkJeb0MlPlFfVG5XWSZOQkVsTlpnWmhrME4ic2FpZzpeNTBnMi48YDlJUj9dKExvdCU3anBoXmRKP0UwVSowWWAuW1U2RjFTLXI+a1NvKEAhYEhtSDtCRk0mcCRnaUBFJDR1ZSZCTTU5OmwuaDIhPy1oRGQtSE0sZ0ppYjxGamNXSDxpRUNdPSxQPC1PK0Y6Iy5mbV0tMCZYZFgzYDlXYjtFYmJGMCZndUZfVD47Jml0REBuTExtV0cjY2QmYiJaSEVRWiFgRUE3IWQscEtaNFZRVSg4WklWNkkkQjg9NF0/cFhWWFEkWyZkVU42REJsQ1xmXVBcSidCQDRIKkZRYlhAMGlJPEBaIlYjMT9JcTo9W0o5L2wnN1AzTk9sWmVicj5TQDE4RzNMbHVBR2EyMSJLRDVtMGw/LGVMPmIvQCU0SE0iLDZFLjpUTysqbClBUFQ6TVs0LmgnUVs5Ulc7Z3VGT2QxRTwrVi5oanIoLUgnZlE+ZDUxSl89P1kqRU5TXW9sQzBNa1I6WWBuI1YiajpqVy5qcF91WiNxdXFDIm9HVVpUJ0RgNE4/PGkjV0w/UUhSZStQNV1XVTJiX1dmKEBJZWl1IjQoWmddJmVuTE0qLCFbWzEtOS9ePG1RPV9iRTllcUtyZEMiZT9DaTorbTZoPGE/LlglVVw9NnNcS0EtNW5rOD5SXCleMyFwWCkjVidjJDZWRlNRR21zSipvNiVOWFAiPm0/U04oKyRaYm0rNEdGN2JWUDQxW29JSys9V1AxdGU/TW5pWlsndURpOiVubjNlaHNzSjJUPDtbaiwqYFhqMjMrTUIlIic+JUBsMDElO2whQUYidGVLc1drRzc3Xi9BLHN1dHI2Xj50KVhWSShyZz9iL21IRTRUS0lcXllnUT0xOz9aXG1tSTVhLGRNNTQ6YkcwWUcoaTFHRTluNSFlTllcREI5VmJtK2FhR01xXTs9dF8wWWkuS200V3JNcVI2XDNDWEg2Kmk2bXE9anAtJFJzUkk4Y15YMSNhOEhMIlljbCZcajpuLSJKbC0mblJkaTwlKCsqZzVMNEhUdTU6T1hWWnVqcCkvPTMrSEAuK2hfZmYyU0xUWSheQ0tIYSYrLGo9XClLbnJyV2ZcP24zLX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTMKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMjIgMDAwMDAgbiAKMDAwMDAwMDIyOSAwMDAwMCBuIAowMDAwMDAwMzM3IDAwMDAwIG4gCjAwMDAwMDA0NDYgMDAwMDAgbiAKMDAwMDAwMDYzMyAwMDAwMCBuIAowMDAwMDAwODMwIDAwMDAwIG4gCjAwMDAwMDA5NDAgMDAwMDAgbiAKMDAwMDAwMTE2OSAwMDAwMCBuIAowMDAwMDAxMjM4IDAwMDAwIG4gCjAwMDAwMDE1MzYgMDAwMDAgbiAKMDAwMDAwMTU5NiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxmODkxNmI4OWMwYjA3ODI4ZWJlYzU0MTNmZTFjN2FhYj48Zjg5MTZiODljMGIwNzgyOGViZWM1NDEzZmUxYzdhYWI+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDEwIDAgUgovUm9vdCA5IDAgUgovU2l6ZSAxMwo+PgpzdGFydHhyZWYKNTA5MwolJUVPRgo="),a=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);
+    btn.href=URL.createObjectURL(new Blob([a],{type:"application/pdf"}));
+    btn.setAttribute("download","Sumangala-Vastrad-Resume.pdf");
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
